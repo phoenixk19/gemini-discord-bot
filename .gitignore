@@ -1,0 +1,4 @@
+*.exe
+bin/
+config.bat
+node_modules
